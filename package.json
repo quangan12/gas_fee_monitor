@@ -1,0 +1,14 @@
+{
+  "name": "06-gas-fee-monitor",
+  "version": "1.0.0",
+  "description": "Monitor EVM gas prices through JSON-RPC",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node src/index.js check"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
